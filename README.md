@@ -122,4 +122,6 @@ Private project - All rights reserved
 Farid Mohammadi
 Mobile App Developer
 
+GitHub: [@faridmohammadi00](https://github.com/faridmohammadi00)
+
 Focus: Performance, reliability, secure client-side design
